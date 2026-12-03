@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+venv/
+.pytest_cache/
+llaves/
+partes/
+red.json
+datos/
